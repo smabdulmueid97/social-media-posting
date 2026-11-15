@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://smabdulmueid97.github.io/social-media-posting/"><img alt="Live" src="https://img.shields.io/badge/Live-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
   <a href="https://github.com/smabdulmueid97/social-media-posting/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/smabdulmueid97/social-media-posting?style=flat-square" /></a>
   <a href="https://github.com/smabdulmueid97/social-media-posting"><img alt="Claude Code skill" src="https://img.shields.io/badge/Claude_Code-skill-blueviolet?style=flat-square" /></a>
   <a href="https://github.com/smabdulmueid97/social-media-posting"><img alt="7 platforms" src="https://img.shields.io/badge/platforms-7-ff69b4?style=flat-square" /></a>
@@ -14,6 +15,10 @@
 <p align="center">
   A Claude Code skill that turns one idea, video, or announcement into platform-ready posts for <b>YouTube, Instagram, Facebook, TikTok, Bilibili, LinkedIn, and X</b>.<br />
   One source, seven versions — each with its own hook, length, and hashtags. <b>Never the same text pasted everywhere.</b>
+</p>
+
+<p align="center">
+  🔗 <b><a href="https://smabdulmueid97.github.io/social-media-posting/">Live: https://smabdulmueid97.github.io/social-media-posting/</a></b>
 </p>
 
 <p align="center">
