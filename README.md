@@ -1,29 +1,67 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="social-media-posting — one idea, seven versions" width="100%" />
+</p>
 
-# social-media-posting
+<p align="center">
+  <b>🚀 Try the live demo — <a href="https://smabdulmueid97.github.io/social-media-posting/">See it in action</a></b>
+</p>
 
-**One idea in. Seven platform-ready posts out.**
+<p align="center">
+  <a href="https://smabdulmueid97.github.io/social-media-posting/"><img alt="Live" src="https://img.shields.io/badge/Live-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
+  <a href="https://github.com/smabdulmueid97/social-media-posting/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/smabdulmueid97/social-media-posting?style=flat-square" /></a>
+  <a href="https://github.com/smabdulmueid97/social-media-posting"><img alt="Claude Code skill" src="https://img.shields.io/badge/Claude_Code-skill-blueviolet?style=flat-square" /></a>
+  <a href="https://github.com/smabdulmueid97/social-media-posting"><img alt="7 platforms" src="https://img.shields.io/badge/platforms-7-ff69b4?style=flat-square" /></a>
+  <a href="https://github.com/smabdulmueid97/social-media-posting/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/smabdulmueid97/social-media-posting?style=flat-square" /></a>
+</p>
 
-Turn one idea, video, or announcement into posts for **YouTube, Instagram, Facebook, TikTok, Bilibili, LinkedIn, and X** — each with its own hook, length, and hashtags. Never the same text pasted everywhere.
+<h1 align="center">social-media-posting</h1>
 
-[![License: MIT](https://img.shields.io/github/license/smabdulmueid97/social-media-posting?style=flat-square)](https://github.com/smabdulmueid97/social-media-posting/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/smabdulmueid97/social-media-posting?style=flat-square)](https://github.com/smabdulmueid97/social-media-posting/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/smabdulmueid97/social-media-posting?style=flat-square)](https://github.com/smabdulmueid97/social-media-posting/commits/main)
+<p align="center">
+  A Claude Code skill that turns one idea, video, or announcement into platform-ready posts for <b>YouTube, Instagram, Facebook, TikTok, Bilibili, LinkedIn, and X</b>.<br />
+  One source, seven versions — each with its own hook, length, and hashtags. <b>Never the same text pasted everywhere.</b>
+</p>
 
-**[▶ Live demo](https://smabdulmueid97.github.io/social-media-posting/)**
+<p align="center">
+  🔗 <b><a href="https://smabdulmueid97.github.io/social-media-posting/">Live: https://smabdulmueid97.github.io/social-media-posting/</a></b>
+</p>
 
-</div>
+<p align="center">
+  <a href="#-install-30-seconds">Install</a> •
+  <a href="#-use-it">Use it</a> •
+  <a href="#-platform-specs">Specs</a> •
+  <a href="#-rules">Rules</a> •
+  <a href="#-layout">Layout</a>
+</p>
 
 ---
 
-## What it does
+```mermaid
+flowchart LR
+    A[One idea] --> B[Master version<br/>hook + message + CTA]
+    B --> C[7 platform versions<br/>own voice + length]
+    C --> D[You review]
+    D --> E[You post]
+```
 
-- **7 platforms, 7 versions** — YouTube, Instagram, Facebook, TikTok, Bilibili, LinkedIn, X. One source, each version rewritten for the platform.
-- **Platform specs baked in** — lengths, caption limits, hashtag counts, checked Oct–Nov 2026 (verify before posting; platforms change them).
-- **Drafts only** — it never publishes anything itself. You post, or use the platform's scheduler.
-- **Facts stay identical everywhere** — same link, same price, same date, on every platform.
+## 🚀 Install (30 seconds)
 
-## Platform specs
+```bash
+git clone https://github.com/smabdulmueid97/social-media-posting.git
+./install.sh
+# copies this skill to ~/.claude/skills/social-media-posting/
+```
+
+Or manually: copy `SKILL.md` to `~/.claude/skills/social-media-posting/SKILL.md`.
+
+## 💬 Use it
+
+```
+post this launch to YouTube, Instagram, TikTok, Bilibili, LinkedIn and X
+```
+
+Fill in `templates/post-brief.md` first if you want — what it is, audience, link, what they should do next, tone, and anything it must (or must not) say.
+
+## 📏 Platform specs — checked Oct–Nov 2026, verify before posting
 
 | Platform | Format | Best length | Caption / title limit |
 |---|---|---|---|
@@ -37,43 +75,20 @@ Turn one idea, video, or announcement into posts for **YouTube, Instagram, Faceb
 
 Universal export: vertical 9:16, 1080×1920, H.264 MP4 + AAC, ≤3 min — valid as a Short, Reel, and TikTok.
 
-## Install — 30 seconds
+## 🛑 Rules
 
-```bash
-git clone https://github.com/smabdulmueid97/social-media-posting.git
-./install.sh
-# copies this skill to ~/.claude/skills/social-media-posting/
-```
-
-Or manually: copy `SKILL.md` to `~/.claude/skills/social-media-posting/SKILL.md`.
-
-## Use it
-
-```
-post this launch to YouTube, Instagram, TikTok, Bilibili, LinkedIn and X
-```
-
-Fill in `templates/post-brief.md` first if you want — what it is, audience, link, what they should do next, tone, and anything it must (or must not) say.
-
-## Rules
-
-- Drafts only — it never publishes anything itself.
+- Drafts only — it never publishes anything itself. You post, or use the platform's scheduler.
 - Facts stay identical everywhere: same link, same price, same date.
 - No invented follower counts, views, or "best time to post" data.
 - No watermarked reposts across platforms, and no machine-translated Chinese titles for Bilibili.
 
-## Layout
+## 🗂️ Layout
 
 ```
 SKILL.md                     # the skill
 templates/post-brief.md      # input brief
 install.sh                   # copies the skill to ~/.claude/skills/
 ```
-
-## Related repos
-
-- [long-to-short-video](https://github.com/smabdulmueid97/long-to-short-video) — turn a long video into short vertical clips, with an ffmpeg cutter
-- [freelancer-skills](https://github.com/smabdulmueid97/freelancer-skills) — Claude Code skills for the money work: invoice, quote, expenses, follow-ups
 
 ## License
 
